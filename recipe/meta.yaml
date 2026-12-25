@@ -3,7 +3,7 @@
 
 package:
   name: r-tidycensus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d3ee230d3248dd333e5c397f5b4643d57b5bdb3892648e5fc3c050393acadae8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
